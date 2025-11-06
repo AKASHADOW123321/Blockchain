@@ -1,0 +1,1 @@
+<html><body><h1>Mini Blockchain</h1><form method='post' action='/add'><input name='data'/><button>Add</button></form><hr>{% for b in chain %}<div><p>{{b.index}}</p><p>{{b.data}}</p><p>{{b.hash}}</p><p>{{b.prev_hash}}</p></div><hr>{% endfor %}</body></html>
